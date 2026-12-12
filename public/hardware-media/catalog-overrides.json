@@ -1,0 +1,48 @@
+{
+  "_instructions": {
+    "howToUse": "Add real product photo URLs or local PNG cutout paths (placed in public/hardware-media/) keyed by component id or exact model substring.",
+    "fields": {
+      "imageUrl": "Product photo shown in Part Picker cards, Builder slots, and PDF spec sheets.",
+      "sideCutoutUrl": "Transparent side-profile PNG cutout layered inside the 2D Airflow & RGB Studio.",
+      "overlayCalibration": "Optional { scale, offsetX, offsetY, fanCount, rgbZones } fine-tuning for real photos."
+    }
+  },
+  "byId": {
+    "cpu-ryzen-9-9950x": {
+      "imageUrl": "/hardware-media/cpu-ryzen-9950x.png",
+      "accentHint": "#ef4444"
+    },
+    "mb-rog-crosshair-x870e-hero": {
+      "imageUrl": "/hardware-media/mb-rog-x870e-hero.png",
+      "sideCutoutUrl": "/hardware-media/mb-rog-x870e-hero.png",
+      "accentHint": "#f43f5e"
+    },
+    "gpu-rtx-5090-founders": {
+      "imageUrl": "/hardware-media/gpu-rtx-5090-fe.png",
+      "sideCutoutUrl": "/hardware-media/gpu-rtx-5090-fe.png",
+      "accentHint": "#22c55e",
+      "overlayCalibration": {
+        "scale": 1.0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fanCount": 2
+      }
+    },
+    "cooler-nzxt-kraken-elite-360-rgb": {
+      "imageUrl": "/hardware-media/cooler-kraken-360.png",
+      "sideCutoutUrl": "/hardware-media/cooler-kraken-360.png",
+      "accentHint": "#a855f7"
+    },
+    "ram-gskill-trident-z5-64gb-ddr5": {
+      "imageUrl": "/hardware-media/ram-trident-z5-rgb.png",
+      "accentHint": "#ec4899"
+    }
+  },
+  "byKeyword": [
+    { "match": "RTX 5090", "category": "gpu", "imageUrl": "/hardware-media/gpu-rtx-5090-fe.png", "accentHint": "#22c55e" },
+    { "match": "Ryzen 9", "category": "cpu", "imageUrl": "/hardware-media/cpu-ryzen-9950x.png", "accentHint": "#ef4444" },
+    { "match": "X870E", "category": "motherboard", "imageUrl": "/hardware-media/mb-rog-x870e-hero.png", "accentHint": "#f43f5e" },
+    { "match": "Kraken Elite", "category": "cooler", "imageUrl": "/hardware-media/cooler-kraken-360.png", "accentHint": "#a855f7" },
+    { "match": "Trident Z5", "category": "ram", "imageUrl": "/hardware-media/ram-trident-z5-rgb.png", "accentHint": "#ec4899" }
+  ]
+}
